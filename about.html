@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Elisha's portfolio project" />
+    <meta name="description" content="Patricia is a front-end developer based in Portugal and she has created projects that she would like to share. Learn more about Patricia" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <script
@@ -28,15 +28,45 @@
     ></script>
     <link rel="stylesheet" href="styles/portfolio.css" />
 
-    <title>SheCodes Portfolio</title>
+    <title>Learn About Patricia</title>
   </head>
   <body>
+    <div class="container">
+      <nav class="d-flex justify-content-between">
+        <a href="/" title="Homepage">
+          <img
+            src="/images/logo.png"
+            alt="Patricia log"
+            class="logo d-none md:d-block"
+          />
+          <img
+            src="/images/small_logo.png"
+            alt="Patricia logo"
+            class="logo d-block md:d-none"
+          />
+        </a>
+        <ul>
+          <li>
+            <a href="/" title="Homepage">Home</a>
+          </li>
+          <li class="active">
+            <a href="/about.html" title="About Patricia">About</a>
+          </li>
+          <li>
+            <a href="/work.html" title="Patricia's work">Work</a>
+          </li>
+          <li>
+            <a href="/contact.html" title="Contact Patricia">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
     <div class="content-container container">
       <div class="row">
         <div class="lg:col-6">
           <div class="content">
-            <h1 class="mb-5">Hi, I am Elisha Geoffrion</h1>
-            <h2 class="mb-5">Front-end developer based in Germany</h2>
+            <h1 class="mb-5">Hi, I am Patricia Pereira</h1>
+            <h2 class="mb-5">Front-end developer based in Portugal</h2>
             <p class="mb-5">
               SheCodes provides workshops to empower women to help them enter
               into the world of software development. Through their workshops
@@ -45,13 +75,45 @@
               you to apply your knowledge and critical thinking skills to learn
               techniques that are not explicit but still relevant.
             </p>
-            <a href="#" class="btn btn-branding">Take a look at my projects</a>
+            <a href="/work.html" class="btn btn-branding">Take a look at my projects</a>
           </div>
         </div>
         <div class="lg:col-6">
-          <img src="/images/profile-picture.png" alt="" class="img-fluid" />
+          <img src="/images/profile-picture.png" alt="Patricia's profile picture" class="img-fluid" />
         </div>
       </div>
+       <footer>
+        <div class="contact-box d-flex justify-content-between mb-5 d-none md:d-flex">
+          <div>
+            <h4>Work Inquiry</h4>
+            <p class="opacity-75">Let's work together</p>
+          </div>
+          <div>
+            <a href="/contact.html" class="btn btn-branding mt-3" title="Contact me">Contact Me</a>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center mb-8">
+          <a href="mailto:patricia@gmail.com" class="email-link" title="Email me"
+            >patricia@gmail.com</a
+          >
+        </div>
+        <div class="social-links d-flex justify-content-center">
+          <a href="https://github.com/patricia" target="_blank" title="GitHub profile">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.instagram.com/patricia" target="_blank" title="Instagram profile">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.facebook.com/patricia" target="_blank" title="Facebook profile">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+        </div>
+        <p class="text-center mt-8">
+          👩‍💻This project was coded by Elisha Geoffrion and it is 
+          <a href="https://github.com/Elisha-RG/portfolio-project" target="_blank">open-sourced</a>
+          
+        </p>
+      </footer>
     </div>
   </body>
 </html>
